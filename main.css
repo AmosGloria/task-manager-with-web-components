@@ -1,0 +1,102 @@
+:root {
+    --primary-color: #F8F9FB;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 1351px;
+    height: 650px;
+    background-color: var(--primary-color);
+    position: relative; 
+    overflow: hidden;
+}
+
+.bubble {
+    position: absolute;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-color: rgb(25, 49, 207, 0.2);
+    border: 1px solid rgb(25, 49, 207, 0.2);
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    box-shadow: 
+        rgb(0, 0, 0, 0.09) 0px -20px 25px 0px inset,
+        rgb(0, 0, 0, 0.09) 0px -20px 30px 0px inset,
+        rgb(0, 0, 0, 0.09) 0px -80px 25px 0px inset,
+        rgb(0, 0, 0, 0.09) 0px 2px 1px,
+        rgb(0, 0, 0, 0.09) 0px 4px 2px,
+        rgb(0, 0, 0, 0.09) 0px 8px 4px,
+        rgb(0, 0, 0, 0.09) 0px 16px 8px,
+        rgb(0, 0, 0, 0.09) 0px 32px 16px;
+    z-index: 10;
+    animation: floating 5s linear infinite; 
+}
+
+.bubble:nth-child(1) {
+    width: 80px;
+    left: 30%;
+}
+
+.bubble:nth-child(2) {
+    width: 90px;
+    left: 5%;
+    animation-delay: 4s;
+    animation-duration: 5s; 
+}
+
+.bubble:nth-child(3) {
+    width: 70px;
+    left: 70%;
+    animation-duration: 5s;
+}
+
+.bubble:nth-child(4) {
+    width: 50px;
+    left: 40%;
+    animation-delay: 6s;
+    z-index: 0;
+}
+
+.bubble:nth-child(5) {
+    width: 110px;
+    left: 75%;
+    animation-delay: 12s;
+}
+
+.bubble:nth-child(6) {
+    width: 150px;
+    left: 10%;
+    animation-delay: 12s;
+    z-index: 0;
+}
+
+.bubble:nth-child(7) {
+    width: 80px;
+    left: 65%;
+    animation-delay: 6s;
+    animation-duration: 5s;
+    z-index: 0;
+}
+
+.bubble:nth-child(8) {
+    width: 80px;
+    left: 20%;
+    animation-duration: 5s; 
+    z-index: 0;
+}
+
+.bubble:nth-child(9) {
+    width: 120px;
+    left: 40%;
+    animation-duration: 5s;
+    z-index: 0;
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(100vh); 
+    }
+    100% {
+        transform: translateY(-100%); 
+    }
+}
